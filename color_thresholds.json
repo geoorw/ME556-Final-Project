@@ -1,0 +1,26 @@
+{
+    "red": {
+        "h_min": 118,
+        "h_max": 1,
+        "s_min": 133,
+        "s_max": 199,
+        "v_min": 14,
+        "v_max": 255
+    },
+    "blue": {
+        "h_min": 100,
+        "h_max": 136,
+        "s_min": 113,
+        "s_max": 224,
+        "v_min": 30,
+        "v_max": 255
+    },
+    "orange": {
+        "h_min": 2,
+        "h_max": 30,
+        "s_min": 141,
+        "s_max": 255,
+        "v_min": 7,
+        "v_max": 255
+    }
+}

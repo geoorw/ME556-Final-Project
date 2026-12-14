@@ -1,0 +1,946 @@
+{
+    "color": "red",
+    "detected_object": {
+        "color": "red",
+        "vision_ready": true,
+        "status": "VISION READY",
+        "x": 244.6907851115469,
+        "y": -10.264634506345018,
+        "top_center": [
+            244.6907851115469,
+            -10.264634506345018,
+            133.32
+        ],
+        "grasp_position": [
+            244.6907851115469,
+            -10.264634506345018,
+            98.32
+        ],
+        "approach_position": [
+            244.6907851115469,
+            -10.264634506345018,
+            163.32
+        ],
+        "orientation": -1.384530808884115,
+        "position_std": 0.1165716461770984,
+        "x_std": 0.11638759909456171,
+        "y_std": 0.006547936273529153,
+        "orientation_std": 0.03489489074811321,
+        "mean_iou": 0.8392445132782042,
+        "mean_solidity": 0.9899450761679548,
+        "valid_frames": 10,
+        "measurement_age_seconds": 0.02816075000737328
+    },
+    "grasp": {
+        "color": "red",
+        "object_position": [
+            244.6907851115469,
+            -10.264634506345018,
+            98.32
+        ],
+        "object_orientation": -1.384530808884115,
+        "corrected_target": [
+            236.30278808783342,
+            10.914483821645238,
+            95.15577885193206
+        ],
+        "joint_angles": [
+            2.6445296124663287,
+            20.900162742449936,
+            60.349659997141885,
+            52.8501772604082,
+            0.0
+        ],
+        "joint_difference": [
+            -1.8554703875336713,
+            -10.599837257550064,
+            16.249659997141883,
+            -5.649822739591798,
+            0.0
+        ],
+        "servo_positions": {
+            "6": 2229,
+            "5": 1612,
+            "4": 719,
+            "3": 1203,
+            "2": 1500,
+            "1": 1000
+        },
+        "holding_servo_positions": {
+            "6": 2229,
+            "5": 1612,
+            "4": 719,
+            "3": 1203,
+            "2": 1500,
+            "1": 1400
+        },
+        "tcp": [
+            236.30278808783342,
+            10.914483821645229,
+            95.15577885193203
+        ],
+        "tool_pitch": 134.1,
+        "wrist_roll": 0.0,
+        "position_error": 2.9777166713245526e-14,
+        "joint_distance": 20.292147921230086,
+        "collision": false,
+        "collision_details": [],
+        "score": 20.292147921230086
+    },
+    "waypoint_count": 34,
+    "collision_valid": true,
+    "collision_issues": [],
+    "execution_authorized": false,
+    "waypoints": [
+        {
+            "name": "Upright",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1380,
+                "6": 2200
+            },
+            "joint_angles": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                0.0,
+                0.0,
+                444.5
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Shoulder backward intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1130,
+                "6": 2200
+            },
+            "joint_angles": [
+                0.0,
+                -22.5,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                -133.3651761792338,
+                0.0,
+                417.97201708018343
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Shoulder backward",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 880,
+                "6": 2200
+            },
+            "joint_angles": [
+                0.0,
+                -45.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                -246.42671324351178,
+                0.0,
+                342.42671324351187
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Align base with object",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                -246.17107934825907,
+                -11.221617196871474,
+                342.42671324351187
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Elbow preparation intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1145,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                22.05,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                -168.3843887298458,
+                -7.6757398036281215,
+                394.8995638368364
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Elbow preparation",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 900,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                44.1,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                -76.60859143669484,
+                -3.4921741797213084,
+                414.3017117364621
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Wrist preparation intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1490,
+                "4": 900,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                44.1,
+                27.0,
+                0.0
+            ],
+            "tcp": [
+                -4.463541526124814,
+                -0.20346888221443926,
+                398.15863624617646
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Wrist preparation",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1190,
+                "4": 900,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                44.1,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                52.49696835012984,
+                2.393054799049044,
+                350.98787120227155
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Grasp elbow adjustment",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1190,
+                "4": 719,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                60.39,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                98.51014834754223,
+                4.490548514836974,
+                308.5051247301848
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Grasp wrist adjustment",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 880,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -45.0,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                97.34120247251258,
+                4.437262551399785,
+                311.52275772650614
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Grasp position intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 1246,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -12.059999999999999,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                198.763862212293,
+                9.06057681602245,
+                223.89015256068996
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Grasp position",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 1612,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                20.88,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                236.2801449154482,
+                10.770742625340926,
+                95.13842132312509
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Close gripper",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 1612,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                20.88,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                236.2801449154482,
+                10.770742625340926,
+                95.13842132312509
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Extraction 1",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 1330,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -4.5,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                213.8444649040063,
+                9.748020487117167,
+                196.6010885740555
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Extraction 2",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 930,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -40.5,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                113.93331119676074,
+                5.193607663446763,
+                303.21313938783715
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Extraction 3",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1203,
+                "4": 719,
+                "5": 600,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -70.2,
+                60.39,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                -3.592980058770223,
+                -0.16378466114808354,
+                332.49972888919984
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Transfer elbow",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1203,
+                "4": 700,
+                "5": 600,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -70.2,
+                62.099999999999994,
+                52.83,
+                0.0
+            ],
+            "tcp": [
+                2.375441512764894,
+                0.10828361885716697,
+                329.62539016280095
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Transfer wrist",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 600,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -70.2,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                4.649064040555459,
+                0.21192585711113798,
+                327.3242422664873
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Transfer preparation",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 830,
+                "6": 2229
+            },
+            "joint_angles": [
+                2.61,
+                -49.5,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                86.03141725081187,
+                3.9217101937761116,
+                310.7458479322927
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Rotate toward tabletop intermediate",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 830,
+                "6": 1886
+            },
+            "joint_angles": [
+                -28.259999999999998,
+                -49.5,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                75.85586049760829,
+                -40.77588739922953,
+                310.7458479322927
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Rotate toward tabletop intermediate",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 830,
+                "6": 1543
+            },
+            "joint_angles": [
+                -59.129999999999995,
+                -49.5,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                44.18786217521229,
+                -73.92034497627631,
+                310.7458479322927
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Rotate toward tabletop",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 830,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                -49.5,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                5.273375391363462e-15,
+                -86.120755715607,
+                310.7458479322927
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Above tabletop - release position intermediate",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 1125,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                -22.95,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                1.0594766237013637e-14,
+                -173.02566330782273,
+                249.60561059438749
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Above tabletop - release position intermediate",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 1420,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                3.5999999999999996,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                1.3681607303951403e-14,
+                -223.43760361725634,
+                156.06830328021988
+            ],
+            "carrying_object": true,
+            "major_waypoint": false
+        },
+        {
+            "name": "Above tabletop - release position",
+            "servo_positions": {
+                "1": 1400,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 1715,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                30.15,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                1.3882850719223364e-14,
+                -226.72415800031726,
+                49.86194685258366
+            ],
+            "carrying_object": true,
+            "major_waypoint": true
+        },
+        {
+            "name": "Object released",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 1715,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                30.15,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                1.3882850719223364e-14,
+                -226.72415800031726,
+                49.86194685258366
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Return Shoulder",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1190,
+                "4": 700,
+                "5": 1380,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                0.0,
+                62.099999999999994,
+                54.0,
+                0.0
+            ],
+            "tcp": [
+                1.342365853776311e-14,
+                -219.22498057577388,
+                169.97953541850737
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Return Wrist Pitch intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1490,
+                "4": 700,
+                "5": 1380,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                0.0,
+                62.099999999999994,
+                27.0,
+                0.0
+            ],
+            "tcp": [
+                1.441213682414173e-14,
+                -235.36805606605952,
+                242.19950363459353
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Return Wrist Pitch",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 700,
+                "5": 1380,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                0.0,
+                62.099999999999994,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                1.3285241707288001e-14,
+                -216.96446218677423,
+                313.87676940097083
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Return Elbow intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1045,
+                "5": 1380,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                0.0,
+                31.049999999999997,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                7.753571868641041e-15,
+                -126.62543802897915,
+                409.3241508813697
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Return Elbow",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1380,
+                "6": 1200
+            },
+            "joint_angles": [
+                -90.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                0.0,
+                0.0,
+                444.5
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        },
+        {
+            "name": "Return Base intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1380,
+                "6": 1533
+            },
+            "joint_angles": [
+                -60.03,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                0.0,
+                0.0,
+                444.5
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Return Base intermediate",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1380,
+                "6": 1867
+            },
+            "joint_angles": [
+                -29.97,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                0.0,
+                0.0,
+                444.5
+            ],
+            "carrying_object": false,
+            "major_waypoint": false
+        },
+        {
+            "name": "Return upright",
+            "servo_positions": {
+                "1": 1000,
+                "2": 1500,
+                "3": 1790,
+                "4": 1390,
+                "5": 1380,
+                "6": 2200
+            },
+            "joint_angles": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "tcp": [
+                0.0,
+                0.0,
+                444.5
+            ],
+            "carrying_object": false,
+            "major_waypoint": true
+        }
+    ]
+}

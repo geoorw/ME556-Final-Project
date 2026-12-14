@@ -1,0 +1,105 @@
+{
+    "timestamp": 1797206231.26626,
+    "coordinate_system": "robot",
+    "units": {
+        "position": "mm",
+        "orientation": "degrees"
+    },
+    "detection_hz": 8.442072649564821,
+    "ready_object_count": 3,
+    "objects": [
+        {
+            "color": "red",
+            "vision_ready": true,
+            "status": "VISION READY",
+            "x": 215.4282770421168,
+            "y": 41.93692424796592,
+            "top_center": [
+                215.4282770421168,
+                41.93692424796592,
+                133.32
+            ],
+            "grasp_position": [
+                215.4282770421168,
+                41.93692424796592,
+                98.32
+            ],
+            "approach_position": [
+                215.4282770421168,
+                41.93692424796592,
+                163.32
+            ],
+            "orientation": -4.6075176258817905,
+            "position_std": 0.33465518674417993,
+            "x_std": 0.2500159846044032,
+            "y_std": 0.22245471776762293,
+            "orientation_std": 1.5040922515205313,
+            "mean_iou": 0.7817346787641329,
+            "mean_solidity": 0.9692512455840566,
+            "valid_frames": 10,
+            "measurement_age_seconds": 0.059563874994637445
+        },
+        {
+            "color": "blue",
+            "vision_ready": true,
+            "status": "VISION READY",
+            "x": 212.37503184237607,
+            "y": -50.068876411983936,
+            "top_center": [
+                212.37503184237607,
+                -50.068876411983936,
+                133.32
+            ],
+            "grasp_position": [
+                212.37503184237607,
+                -50.068876411983936,
+                98.32
+            ],
+            "approach_position": [
+                212.37503184237607,
+                -50.068876411983936,
+                163.32
+            ],
+            "orientation": -7.498371818932284,
+            "position_std": 0.07417651636075724,
+            "x_std": 0.040803795960093626,
+            "y_std": 0.06194518395052786,
+            "orientation_std": 0.37018285612219504,
+            "mean_iou": 0.8098916889529313,
+            "mean_solidity": 0.9424833422023084,
+            "valid_frames": 10,
+            "measurement_age_seconds": 0.059566625001025386
+        },
+        {
+            "color": "orange",
+            "vision_ready": true,
+            "status": "VISION READY",
+            "x": 292.8034359005841,
+            "y": -0.7630555909363798,
+            "top_center": [
+                292.8034359005841,
+                -0.7630555909363798,
+                133.32
+            ],
+            "grasp_position": [
+                292.8034359005841,
+                -0.7630555909363798,
+                98.32
+            ],
+            "approach_position": [
+                292.8034359005841,
+                -0.7630555909363798,
+                163.32
+            ],
+            "orientation": -2.5580187858549834,
+            "position_std": 0.08708561807765686,
+            "x_std": 0.07504967036123857,
+            "y_std": 0.04417524028952127,
+            "orientation_std": 0.35573253705078983,
+            "mean_iou": 0.9753510320381199,
+            "mean_solidity": 0.9822708252158554,
+            "valid_frames": 10,
+            "measurement_age_seconds": 0.059567415999481454
+        }
+    ]
+}
